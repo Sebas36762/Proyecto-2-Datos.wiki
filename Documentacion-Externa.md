@@ -50,7 +50,6 @@ Se uso lenguaje de programación HTML y CSS para el diseño y formato de la pagi
 ***
 
 Problemas encontrados.
-No se pudo establecer la conexion TCP
 No se pudo generar el arbol binario en la pagina web
 No se pudo mantener el registro de las expresiones dadas por el usuario y no las puede consultar
 
