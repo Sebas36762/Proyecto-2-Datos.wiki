@@ -35,7 +35,7 @@ Todo esto por medio de programacion JSP.
 
 ***
 b. Diagrama de clases:
-![](https://discord.com/channels/@me/819678169606651934/908414570404671499)
+https://cdn.discordapp.com/attachments/819678169606651934/908414570585006080/UML.png
 
 ***
 c. Descripción de las estructuras de datos desarrolladas:
@@ -50,6 +50,7 @@ Se uso lenguaje de programación HTML y CSS para el diseño y formato de la pagi
 ***
 
 Problemas encontrados.
-No se pudo mantener el registro de las expresiones dadas por el usuario y no las puede consultar
-
+No se pudo mantener el registro de las expresiones dadas por el usuario y no las puede consultar.
+Solo expresiones con numeros de un digito.
+La operación de modulo(%) no se ejecuta bien.
 ***
