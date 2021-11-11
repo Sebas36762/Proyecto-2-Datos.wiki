@@ -35,8 +35,7 @@ Todo esto por medio de programacion JSP.
 
 ***
 b. Diagrama de clases:
-https://cdn.discordapp.com/attachments/819678169606651934/908414570585006080/UML.png
-
+![](https://cdn.discordapp.com/attachments/819678169606651934/908414570585006080/UML.png)
 ***
 c. Descripción de las estructuras de datos desarrolladas:
 Tomcat: Este es un servidor remoto que permite la creacion de la pagina web, el cual se abrieron los puertos de manera local.
