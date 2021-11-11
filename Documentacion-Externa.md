@@ -35,7 +35,7 @@ Todo esto por medio de programacion JSP.
 
 ***
 b. Diagrama de clases:
-
+![](https://discord.com/channels/@me/819678169606651934/908414570404671499)
 
 ***
 c. Descripción de las estructuras de datos desarrolladas:
